@@ -134,3 +134,15 @@ We use a specialized `.tmux.conf` optimized for high-volume agent output and **T
 - **Reattach:** `tmux attach -t agents` (Great for switching computers via Termius).
 
 ---
+
+---
+
+## 🌈 Color Science & Calibration (dcal)
+
+The hub incorporates professional display calibration standards from **dcal**:
+
+- **Principles:** Achromatic UI design per **SMPTE ST 2080-3** to prevent color perception bias.
+- **Math:** Bradford transforms, CIEDE2000 Delta-E, and industry-standard Transfer Functions (sRGB, BT.1886, PQ).
+- **Knowledge Base:** `knowledge/color-science/dcal-principles.md`
+
+---
