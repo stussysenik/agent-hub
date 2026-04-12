@@ -1,12 +1,168 @@
 model = "gpt-5.4"
 model_reasoning_effort = "xhigh"
-
-# Replace these absolute paths with your own working directories.
-[projects."/absolute/path/to/work-repo"]
+service_tier = "fast"
+[projects."/Users/s3nik/Desktop/strava-art-work-planner"]
 trust_level = "trusted"
 
-[projects."/absolute/path/to/experimental-repo"]
+[projects."/Users/s3nik/Desktop/kimi-playground"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/dance-hit-audio-signature-matlab-playground"]
 trust_level = "untrusted"
+
+[projects."/Users/s3nik/Desktop/breakdex"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/clean-writer"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/breakdex-flutter"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/perplexity-clone"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/v0-ipod"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/playlist-bw-view"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/mymind-clone-web"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/symphony-hub"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/MusicBrowser"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/autoresearch-playground"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/claude-code-elixir"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/cc-config"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/orthographic-projections-zig"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/redwood-mymind-clone-web"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/bubbletea-zig"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/openpilot-zig"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/openscreen-zig"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/portfolio-forever"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/tesseract-benchmark"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/framekeep"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/blender-zig"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/symphony-setup"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/design-engineering"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/toolmotion"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/aether-gpu"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/rhino-nlcli"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/dont-hold-back"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/dcal"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/fisher-yates-shuffle"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/untitled-ui-demo"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/creative-t-shirts"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/rb-fulala.cz"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/math-explainer-redwood"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/radio-codec-wwwr"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/artist-os-audio"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/lmstudio-gemma4-study"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/mymind-clone-web-re-write"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/expense-os"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/Perplexica"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Library/Mobile Documents/com~apple~CloudDocs/Desktop/v0-ipod"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/notion-api"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/readwise-highlights"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/fulala-ruby"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/fast-gif"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/auction-template"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/wholesome-era-crew"]
+trust_level = "trusted"
+
+[projects."/Users/s3nik/Desktop/portfolio-system"]
+trust_level = "trusted"
 
 [notice.model_migrations]
 "gpt-5.2-codex" = "gpt-5.3-codex"
+
+[mcp_servers.fff]
+command = "fff-mcp"
+
+[mcp_servers.sequential-thinking]
+command = "npx"
+args = ["-y", "@modelcontextprotocol/server-sequential-thinking"]

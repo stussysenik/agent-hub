@@ -6,6 +6,19 @@ Designed for **High-Speed Mobility**: Go from a fresh machine to a fully-equippe
 
 ---
 
+## 🧠 Concepts: MCPs vs. Skills vs. CLI
+
+Understanding your toolkit:
+
+| Concept | What it is | When to use it |
+| :--- | :--- | :--- |
+| **MCP (Protocol)** | **Standardized Data Bridge.** Connects agents to external data/tools (Brave, DevTools, DBs). | When the agent needs **access** to specific APIs or system capabilities. |
+| **Skills (Prompt-based)** | **Expert Knowledge & Patterns.** Custom instructions/workflows (React-Doctor, SwiftUI-Pro). | When the agent needs **domain expertise** or a specific "way of working." |
+| **MCP + Skills** | **The Power Combo.** Knowledge (Skill) + Real-world action (MCP). | Example: Using `react-doctor` (Skill) + `chrome-devtools` (MCP) to audit a live site. |
+| **CLI / Shell** | **Direct Control.** Running commands manually in the terminal. | When you know exactly what to do and need **immediate execution** without LLM reasoning. |
+
+---
+
 ## 🚀 Quick Setup (New Machine)
 
 1.  **Clone the Hub:**
@@ -24,14 +37,26 @@ Designed for **High-Speed Mobility**: Go from a fresh machine to a fully-equippe
     ln -sf ~/Desktop/agent-hub/configs/gemini/settings.json ~/.gemini/settings.json
     ln -sf ~/Desktop/agent-hub/configs/gemini/projects.json ~/.gemini/projects.json
 
+    # Claude Code
+    ln -sf ~/Desktop/agent-hub/configs/claude-code/claude-code.json ~/.claude.json
+
+    # Pi Agent
+    mkdir -p ~/.pi
+    ln -sf ~/Desktop/agent-hub/configs/pi/pi-config.settings.json ~/.pi/settings.json
+
+    # Codex
+    mkdir -p ~/.codex
+    ln -sf ~/Desktop/agent-hub/configs/codex/codex-config.toml ~/.codex/config.toml
+
     # Agent Skills
     mkdir -p ~/.agents/skills
     ln -sf ~/Desktop/agent-hub/skills/* ~/.agents/skills/
     ```
 
-3.  **Install Required MCPs:**
+3.  **Install Required Tools:**
     ```bash
-    npm install -g @modelcontextprotocol/server-sequential-thinking \
+    npm install -g portless opensrc \
+                @modelcontextprotocol/server-sequential-thinking \
                 @modelcontextprotocol/server-brave-search \
                 chrome-devtools-mcp@latest
     ```
@@ -44,7 +69,6 @@ Designed for **High-Speed Mobility**: Go from a fresh machine to a fully-equippe
 | :--- | :--- | :--- |
 | **Main Configs** | `stussysenik/agent-hub` | This repository (Configs, Skills, MCPs) |
 | **Pi Agent** | `stussysenik/pi-agent-global` | Nix-based Pi Agent environments |
-| **Pi Configs** | `~/Desktop/pi-config` | Local Pi Agent project settings |
 | **Inference Swarm** | `stussysenik/private-local-inference` | MTS Inference & Nix Flakes |
 | **Claude Code** | `stussysenik/cc-config` | Claude Code settings and Gates |
 | **Codex** | `stussysenik/codex-claude-config` | Codex templates and sync scripts |
@@ -52,50 +76,36 @@ Designed for **High-Speed Mobility**: Go from a fresh machine to a fully-equippe
 
 ---
 
-## 🔍 Internet & Dev Tools (MCP)
+## 🔍 Tools & MCPs
 
-### 🌎 Search
+### 🌎 Internet & Search
 - **Brave Search:** Configured in `mcpServers.json` with API Key.
 - **Exa.ai:** (Recommended) Use `@exa/mcp-server`.
-  - *Setup:* `npm install -g @exa/mcp-server`
-  - *Env:* `EXA_API_KEY`
+- **OpenSrc:** Fetch package source for deep context. (`npx opensrc mcp`)
 
-### 🛠️ Chrome DevTools
-- **Chrome DevTools MCP:** Enabled in both OpenCode and Gemini. 
-- *Usage:* Provides direct control over browser instances for debugging and testing.
-
----
-
-## 📁 Repository Structure
-
-- `configs/`: Standardized JSON/TOML for all CLI agents.
-- `skills/`: Reusable agent capabilities (React-Doctor, SwiftUI, etc.).
-- `mcp/`: Shared MCP server definitions (`mcpServers.json`).
-- `nix/`: Nix flakes for reproducible agent environments.
-- `scripts/`: Unified automation and sync scripts.
-
----
-
-**Last Updated:** Sun Apr 12 17:19:30 CEST 2026
+### 🛠️ Developer Experience
+- **Portless:** Local development proxy (`named.localhost` URLs).
+- **Chrome DevTools MCP:** Universal debugging bridge.
+- **Sequential Thinking:** Universal reasoning standard for all agents.
 
 ---
 
 ## 🎨 Design & Quality Skills
 
-The hub includes specialized skills from **Emil Kowalski** and others to maintain high interaction and visual standards:
+The hub includes specialized skills to maintain high standards:
 
 ### 🛠️ Development Health
-- **React Doctor:** Automatic audit for React best practices, hook usage, and performance.
+- **React Doctor:** Automatic audit for React best practices and performance.
   - *Usage:* `activate_skill react-doctor`
 
 ### ✨ Motion & Interaction
-- **Emil Design Eng:** Philosophical guidelines on UI polish and invisible details.
-- **Design Motion Principles:** Expert motion audits (Emil Kowalski, Jakub Krehel, Jhey Tompkins).
+- **Emil Design Eng:** UI polish and invisible details.
+- **Design Motion Principles:** Expert motion audits (Emil Kowalski, Jhey Tompkins).
   - *Usage:* `activate_skill design-motion-principles`
 
 ### 📐 System Architecture
-- **OpenSpec:** Spec-driven development system for resilient full-stack rewrites.
-  - *Config:* `configs/openspec/openspec.json`
-  - *Commands:* `openspec init`, `openspec change`, `openspec instructions`
+- **OpenSpec:** Spec-driven development system for full-stack rewrites.
 
 ---
+
+**Last Updated:** Sun Apr 12 17:31:42 CEST 2026
