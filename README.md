@@ -109,3 +109,28 @@ The hub includes specialized skills to maintain high standards:
 ---
 
 **Last Updated:** Sun Apr 12 17:31:42 CEST 2026
+
+---
+
+## 🖥️ Runtime & Terminal (tmux + Termius)
+
+To avoid formatting issues, "infinite scroll" loops, and lost agent processes, always run your agents inside **tmux**.
+
+### 🛠️ Tmux Optimization
+We use a specialized `.tmux.conf` optimized for high-volume agent output and **Termius** compatibility.
+
+1.  **Link the config:**
+    ```bash
+    ln -sf ~/Desktop/agent-hub/configs/tmux/.tmux.conf ~/.tmux.conf
+    ```
+2.  **Key Fixes Applied:**
+    - **TrueColor Support:** Enables proper syntax highlighting for `react-doctor` and `design-motion-principles`.
+    - **Scroll Fix:** Disables alternate-screen scroll-lock (`smcup@`) to prevent "infinite scroll positions" in Termius.
+    - **Mouse Mode:** Essential for natural scrolling through long agent thought-chains.
+
+### ⚡ Workflow
+- **Start session:** `tmux new -s agents`
+- **Detach:** `Ctrl+b, d`
+- **Reattach:** `tmux attach -t agents` (Great for switching computers via Termius).
+
+---
