@@ -1,0 +1,651 @@
+{
+  "numStartups": 27,
+  "installMethod": "native",
+  "autoUpdates": false,
+  "theme": "light-ansi",
+  "hasSeenTasksHint": true,
+  "tipsHistory": {
+    "new-user-warmup": 8,
+    "plan-mode-for-complex-tasks": 1,
+    "memory-command": 16,
+    "theme-command": 21,
+    "default-permission-mode-config": 21,
+    "status-line": 26,
+    "prompt-queue": 8,
+    "enter-to-steer-in-relatime": 21,
+    "todo-list": 21,
+    "ide-upsell-external-terminal": 1,
+    "install-github-app": 21,
+    "install-slack-app": 22,
+    "drag-and-drop-images": 22,
+    "paste-images-mac": 23,
+    "double-esc-code-restore": 23,
+    "continue": 23,
+    "shift-tab": 23,
+    "image-paste": 22,
+    "desktop-app": 17,
+    "web-app": 17,
+    "mobile-app": 18,
+    "guest-passes": 24,
+    "shift-enter": 24,
+    "frontend-design-plugin": 19,
+    "custom-agents": 21,
+    "agent-flag": 21,
+    "permissions": 21,
+    "rename-conversation": 26,
+    "custom-commands": 26,
+    "overage-promo": 23
+  },
+  "promptQueueUseCount": 18,
+  "showExpandedTodos": true,
+  "cachedStatsigGates": {
+    "tengu_log_1p_events": false,
+    "tengu_disable_bypass_permissions_mode": false,
+    "tengu_tool_pear": false,
+    "code_slack_app_install_banner": false
+  },
+  "cachedGrowthBookFeatures": {
+    "tengu_1p_event_batch_config": {
+      "scheduledDelayMillis": 5000,
+      "maxExportBatchSize": 200,
+      "maxQueueSize": 8192
+    },
+    "tengu_mcp_tool_search": true,
+    "tengu_scratch": false,
+    "tengu_brass_pebble": false,
+    "tengu_event_sampling_config": {},
+    "tengu_log_segment_events": false,
+    "tengu_log_datadog_events": true,
+    "tengu_marble_anvil": true,
+    "tengu_tool_pear": false,
+    "tengu_scarf_coffee": false,
+    "tengu_keybinding_customization_release": true,
+    "tengu_c4w_usage_limit_notifications_enabled": true,
+    "tengu_thinkback": false,
+    "tengu_pid_based_version_locking": true,
+    "tengu_disable_bypass_permissions_mode": false,
+    "tengu-top-of-feed-tip": {
+      "tip": "",
+      "color": ""
+    },
+    "tengu_react_vulnerability_warning": false,
+    "tengu_code_diff_cli": true,
+    "tengu_pr_status_cli": true,
+    "tengu_post_compact_survey": false,
+    "tengu_claudeai_mcp_connectors": false,
+    "tengu_marble_kite": false,
+    "tengu_tool_search_unsupported_models": [
+      "haiku"
+    ],
+    "tengu_system_prompt_global_cache": true,
+    "tengu_attribution_header": true,
+    "enhanced_telemetry_beta": false,
+    "tengu_workout": false,
+    "tengu_coral_fern": false,
+    "tengu_cache_plum_violet": true,
+    "tengu_streaming_tool_execution2": true,
+    "tengu_tst_kx7": false,
+    "tengu_session_memory": false,
+    "tengu_plank_river_frost": "user_intent",
+    "tengu_plan_mode_interview_phase": false,
+    "tengu_cork_m4q": true,
+    "tengu_permission_explainer": true,
+    "tengu_plum_vx3": true,
+    "tengu_file_write_optimization": false,
+    "tengu_sm_compact": false,
+    "tengu_compact_cache_prefix": true,
+    "tengu_compact_streaming_retry": false,
+    "tengu_oboe": true,
+    "tengu_tst_names_in_messages": false,
+    "tengu_vinteuil_phrase": true,
+    "tengu_chomp_inflection": true,
+    "tengu_silver_lantern": true,
+    "tengu_copper_lantern": true,
+    "tengu_workout2": true,
+    "tengu_penguins_enabled": true,
+    "tengu_copper_lantern_config": {
+      "meridian": "2026-02-05T07:59:00Z"
+    },
+    "tengu_penguins_off": null,
+    "tengu_mcp_elicitation": false,
+    "tengu_snippet_save": false
+  },
+  "userID": "6352e634331ba936323fa5990354b1dca67fd03758fe8952ec280691e3d9f0be",
+  "firstStartTime": "2026-02-01T21:45:03.051Z",
+  "sonnet45MigrationComplete": true,
+  "opus45MigrationComplete": true,
+  "opusProMigrationComplete": true,
+  "thinkingMigrationComplete": true,
+  "cachedChromeExtensionInstalled": false,
+  "changelogLastFetched": 1770841109048,
+  "autoUpdatesProtectedForNative": true,
+  "passesEligibilityCache": {
+    "707054ac-f969-42e7-8bfd-94a7f47aa31e": {
+      "eligible": true,
+      "referral_code_details": {
+        "code": "93-rjzOcmA",
+        "campaign": "claude_code_guest_pass",
+        "referral_link": "https://claude.ai/referral/93-rjzOcmA"
+      },
+      "referrer_reward": null,
+      "remaining_passes": 3,
+      "timestamp": 1770841109031
+    }
+  },
+  "claudeCodeFirstTokenDate": "2026-01-12T23:42:30.377989Z",
+  "shiftEnterKeyBindingInstalled": true,
+  "projects": {
+    "/Users/s3nik/Desktop/mymind-clone-web": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": true,
+      "projectOnboardingSeenCount": 0,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "hasCompletedProjectOnboarding": true,
+      "reactVulnerabilityCache": {
+        "detected": false,
+        "package": null,
+        "packageName": null,
+        "version": null,
+        "packageManager": null
+      },
+      "exampleFiles": [
+        "layout.tsx",
+        "ai.ts",
+        "scraper.ts",
+        "InstagramCard.tsx",
+        "enrich/route.ts"
+      ],
+      "exampleFilesGeneratedAt": 1769982413014,
+      "lastCost": 25.794341199999987,
+      "lastAPIDuration": 3895486,
+      "lastAPIDurationWithoutRetries": 3895265,
+      "lastToolDuration": 1097873,
+      "lastDuration": 7002321,
+      "lastLinesAdded": 1467,
+      "lastLinesRemoved": 495,
+      "lastTotalInputTokens": 124804,
+      "lastTotalOutputTokens": 181629,
+      "lastTotalCacheCreationInputTokens": 1499336,
+      "lastTotalCacheReadInputTokens": 34373266,
+      "lastTotalWebSearchRequests": 7,
+      "lastModelUsage": {
+        "claude-opus-4-6": {
+          "inputTokens": 450,
+          "outputTokens": 137826,
+          "cacheReadInputTokens": 31415564,
+          "cacheCreationInputTokens": 811070,
+          "webSearchRequests": 0,
+          "costUSD": 24.22486949999999
+        },
+        "claude-haiku-4-5-20251001": {
+          "inputTokens": 124354,
+          "outputTokens": 43803,
+          "cacheReadInputTokens": 2957702,
+          "cacheCreationInputTokens": 688266,
+          "webSearchRequests": 7,
+          "costUSD": 1.5694717000000005
+        }
+      },
+      "lastSessionId": "2d9041d1-c887-4165-bbfa-b774b6889262",
+      "lastFpsAverage": 11.7,
+      "lastFpsLow1Pct": 36.73
+    },
+    "/Users/s3nik/Desktop/mengxuanzou.com": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": true,
+      "projectOnboardingSeenCount": 1,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "reactVulnerabilityCache": {
+        "detected": false,
+        "package": null,
+        "packageName": null,
+        "version": null,
+        "packageManager": null
+      },
+      "lastCost": 5.396856200000003,
+      "lastAPIDuration": 1123927,
+      "lastAPIDurationWithoutRetries": 1123814,
+      "lastToolDuration": 442600,
+      "lastDuration": 3055173,
+      "lastLinesAdded": 1392,
+      "lastLinesRemoved": 295,
+      "lastTotalInputTokens": 89200,
+      "lastTotalOutputTokens": 57391,
+      "lastTotalCacheCreationInputTokens": 352030,
+      "lastTotalCacheReadInputTokens": 4424541,
+      "lastTotalWebSearchRequests": 0,
+      "lastFpsAverage": 11.21,
+      "lastFpsLow1Pct": 12.85,
+      "lastModelUsage": {
+        "claude-opus-4-5-20251101": {
+          "inputTokens": 756,
+          "outputTokens": 48316,
+          "cacheReadInputTokens": 4155389,
+          "cacheCreationInputTokens": 301342,
+          "webSearchRequests": 0,
+          "costUSD": 5.1727620000000005
+        },
+        "claude-haiku-4-5-20251001": {
+          "inputTokens": 88444,
+          "outputTokens": 9075,
+          "cacheReadInputTokens": 269152,
+          "cacheCreationInputTokens": 50688,
+          "webSearchRequests": 0,
+          "costUSD": 0.2240942
+        }
+      },
+      "lastSessionId": "32815c13-b9b7-4cc1-b4f3-49ff6964d083"
+    },
+    "/Users/s3nik/Desktop/mxzou.com": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": true,
+      "projectOnboardingSeenCount": 0,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "reactVulnerabilityCache": {
+        "detected": false,
+        "package": null,
+        "packageName": null,
+        "version": null,
+        "packageManager": null
+      },
+      "lastCost": 1.6876236500000001,
+      "lastAPIDuration": 402643,
+      "lastAPIDurationWithoutRetries": 402585,
+      "lastToolDuration": 193439,
+      "lastDuration": 206774977,
+      "lastLinesAdded": 277,
+      "lastLinesRemoved": 29,
+      "lastTotalInputTokens": 38064,
+      "lastTotalOutputTokens": 17257,
+      "lastTotalCacheCreationInputTokens": 52773,
+      "lastTotalCacheReadInputTokens": 2061642,
+      "lastTotalWebSearchRequests": 0,
+      "lastFpsAverage": 4.54,
+      "lastFpsLow1Pct": 15.13,
+      "lastModelUsage": {
+        "claude-haiku-4-5-20251001": {
+          "inputTokens": 37527,
+          "outputTokens": 3093,
+          "cacheReadInputTokens": 73539,
+          "cacheCreationInputTokens": 10678,
+          "webSearchRequests": 0,
+          "costUSD": 0.0736934
+        },
+        "claude-opus-4-5-20251101": {
+          "inputTokens": 537,
+          "outputTokens": 14164,
+          "cacheReadInputTokens": 1988103,
+          "cacheCreationInputTokens": 42095,
+          "webSearchRequests": 0,
+          "costUSD": 1.6139302500000003
+        }
+      },
+      "lastSessionId": "5f56a671-0355-497f-aed4-c430d5996588"
+    },
+    "/Users/s3nik": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": false,
+      "projectOnboardingSeenCount": 0,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "exampleFiles": [],
+      "reactVulnerabilityCache": {
+        "detected": false,
+        "package": null,
+        "packageName": null,
+        "version": null,
+        "packageManager": null
+      },
+      "hasCompletedProjectOnboarding": true,
+      "lastCost": 0,
+      "lastAPIDuration": 0,
+      "lastAPIDurationWithoutRetries": 0,
+      "lastToolDuration": 0,
+      "lastDuration": 42951,
+      "lastLinesAdded": 0,
+      "lastLinesRemoved": 0,
+      "lastTotalInputTokens": 0,
+      "lastTotalOutputTokens": 0,
+      "lastTotalCacheCreationInputTokens": 0,
+      "lastTotalCacheReadInputTokens": 0,
+      "lastTotalWebSearchRequests": 0,
+      "lastFpsAverage": 0.74,
+      "lastFpsLow1Pct": 224.62,
+      "lastModelUsage": {},
+      "lastSessionId": "39f96f7c-5a09-432f-8f8e-c319a3cc589d"
+    },
+    "/Users/s3nik/Desktop/clean-writer": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": true,
+      "projectOnboardingSeenCount": 0,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "reactVulnerabilityCache": {
+        "detected": false,
+        "package": null,
+        "packageName": null,
+        "version": null,
+        "packageManager": null
+      },
+      "exampleFiles": [
+        "App.tsx",
+        "Typewriter.tsx",
+        "Toolbar.tsx",
+        "localSyntaxService.ts",
+        "constants.ts"
+      ],
+      "exampleFilesGeneratedAt": 1770505822746,
+      "hasCompletedProjectOnboarding": true,
+      "lastCost": 12.329233900000004,
+      "lastAPIDuration": 1471060,
+      "lastAPIDurationWithoutRetries": 1470884,
+      "lastToolDuration": 1123411,
+      "lastDuration": 2735506,
+      "lastLinesAdded": 686,
+      "lastLinesRemoved": 300,
+      "lastTotalInputTokens": 105064,
+      "lastTotalOutputTokens": 73396,
+      "lastTotalCacheCreationInputTokens": 1049334,
+      "lastTotalCacheReadInputTokens": 15168728,
+      "lastTotalWebSearchRequests": 1,
+      "lastFpsAverage": 17.9,
+      "lastFpsLow1Pct": 14.69,
+      "lastModelUsage": {
+        "claude-haiku-4-5-20251001": {
+          "inputTokens": 104004,
+          "outputTokens": 28907,
+          "cacheReadInputTokens": 2437504,
+          "cacheCreationInputTokens": 442906,
+          "webSearchRequests": 1,
+          "costUSD": 1.0559219000000002
+        },
+        "claude-opus-4-5-20251101": {
+          "inputTokens": 1060,
+          "outputTokens": 44489,
+          "cacheReadInputTokens": 12731224,
+          "cacheCreationInputTokens": 606428,
+          "webSearchRequests": 0,
+          "costUSD": 11.273311999999997
+        }
+      },
+      "lastSessionId": "5f41a98a-de03-44b4-97f3-1520f59380b0"
+    },
+    "/Users/s3nik/Desktop/v0-ipod": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": true,
+      "projectOnboardingSeenCount": 0,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "reactVulnerabilityCache": {
+        "detected": false,
+        "package": null,
+        "packageName": null,
+        "version": null,
+        "packageManager": null
+      },
+      "exampleFiles": [
+        "ipod-classic.tsx",
+        "layout.tsx",
+        "three-d-ipod.tsx",
+        "ipod-screen.tsx",
+        "export-utils.ts"
+      ],
+      "exampleFilesGeneratedAt": 1770508665191,
+      "hasCompletedProjectOnboarding": true,
+      "lastCost": 4.50261025,
+      "lastAPIDuration": 672993,
+      "lastAPIDurationWithoutRetries": 672949,
+      "lastToolDuration": 466568,
+      "lastDuration": 77331514,
+      "lastLinesAdded": 182,
+      "lastLinesRemoved": 100,
+      "lastTotalInputTokens": 83164,
+      "lastTotalOutputTokens": 34229,
+      "lastTotalCacheCreationInputTokens": 359783,
+      "lastTotalCacheReadInputTokens": 4225859,
+      "lastTotalWebSearchRequests": 1,
+      "lastFpsAverage": 14.55,
+      "lastFpsLow1Pct": 10.96,
+      "lastModelUsage": {
+        "claude-haiku-4-5-20251001": {
+          "inputTokens": 80324,
+          "outputTokens": 10437,
+          "cacheReadInputTokens": 380380,
+          "cacheCreationInputTokens": 91664,
+          "webSearchRequests": 1,
+          "costUSD": 0.29512700000000003
+        },
+        "claude-opus-4-5-20251101": {
+          "inputTokens": 2840,
+          "outputTokens": 23792,
+          "cacheReadInputTokens": 3845479,
+          "cacheCreationInputTokens": 268119,
+          "webSearchRequests": 0,
+          "costUSD": 4.20748325
+        }
+      },
+      "lastSessionId": "d35d3f61-e0a9-45bd-8cda-74381654b66f"
+    },
+    "/Users/s3nik/Desktop/fulala-live-menu": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": true,
+      "projectOnboardingSeenCount": 0,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "reactVulnerabilityCache": {
+        "detected": false,
+        "package": null,
+        "packageName": null,
+        "version": null,
+        "packageManager": null
+      },
+      "exampleFiles": [
+        "schema.ts",
+        "CurrencyLens.svelte",
+        "LayoutRenderer.svelte",
+        "defaults.ts",
+        "OrderCart.svelte"
+      ],
+      "exampleFilesGeneratedAt": 1770688010771,
+      "hasCompletedProjectOnboarding": true,
+      "lastCost": 0.3575590999999999,
+      "lastAPIDuration": 100497,
+      "lastAPIDurationWithoutRetries": 100487,
+      "lastToolDuration": 116259,
+      "lastDuration": 24442875,
+      "lastLinesAdded": 0,
+      "lastLinesRemoved": 0,
+      "lastTotalInputTokens": 11170,
+      "lastTotalOutputTokens": 6587,
+      "lastTotalCacheCreationInputTokens": 60774,
+      "lastTotalCacheReadInputTokens": 458410,
+      "lastTotalWebSearchRequests": 0,
+      "lastFpsAverage": 0.13,
+      "lastFpsLow1Pct": 230.02,
+      "lastModelUsage": {
+        "claude-opus-4-6": {
+          "inputTokens": 1581,
+          "outputTokens": 1758,
+          "cacheReadInputTokens": 103429,
+          "cacheCreationInputTokens": 21758,
+          "webSearchRequests": 0,
+          "costUSD": 0.23955700000000002
+        },
+        "claude-haiku-4-5-20251001": {
+          "inputTokens": 9589,
+          "outputTokens": 4829,
+          "cacheReadInputTokens": 354981,
+          "cacheCreationInputTokens": 39016,
+          "webSearchRequests": 0,
+          "costUSD": 0.11800210000000001
+        }
+      },
+      "lastSessionId": "0f163e18-ea7e-4b27-92ef-8a47ddcb5586"
+    },
+    "/Users/s3nik/Desktop/hype-commerce-swiss-tool": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": true,
+      "projectOnboardingSeenCount": 1,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "reactVulnerabilityCache": {
+        "detected": false,
+        "package": null,
+        "packageName": null,
+        "version": null,
+        "packageManager": null
+      },
+      "lastCost": 0.03306674999999999,
+      "lastAPIDuration": 6277,
+      "lastAPIDurationWithoutRetries": 6273,
+      "lastToolDuration": 1,
+      "lastDuration": 224530,
+      "lastLinesAdded": 0,
+      "lastLinesRemoved": 0,
+      "lastTotalInputTokens": 704,
+      "lastTotalOutputTokens": 265,
+      "lastTotalCacheCreationInputTokens": 2809,
+      "lastTotalCacheReadInputTokens": 17483,
+      "lastTotalWebSearchRequests": 0,
+      "lastFpsAverage": 23.56,
+      "lastFpsLow1Pct": 650.32,
+      "lastModelUsage": {
+        "claude-haiku-4-5-20251001": {
+          "inputTokens": 694,
+          "outputTokens": 30,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "webSearchRequests": 0,
+          "costUSD": 0.000844
+        },
+        "claude-opus-4-5-20251101": {
+          "inputTokens": 10,
+          "outputTokens": 235,
+          "cacheReadInputTokens": 17483,
+          "cacheCreationInputTokens": 2809,
+          "webSearchRequests": 0,
+          "costUSD": 0.032222749999999994
+        }
+      },
+      "lastSessionId": "f5b470c4-02cb-49a7-90bd-cf36d601e6bd"
+    }
+  },
+  "hasCompletedOnboarding": true,
+  "lastOnboardingVersion": "2.1.29",
+  "githubRepoPaths": {
+    "stussysenik/mymind-clone-web": [
+      "/Users/s3nik/Desktop/mymind-clone-web"
+    ],
+    "stussysenik/clean-writer": [
+      "/Users/s3nik/Desktop/clean-writer"
+    ],
+    "stussysenik/v0-ipod": [
+      "/Users/s3nik/Desktop/v0-ipod"
+    ],
+    "stussysenik/fulala-live-menu": [
+      "/Users/s3nik/Desktop/fulala-live-menu"
+    ]
+  },
+  "lastReleaseNotesSeen": "2.1.29",
+  "passesUpsellSeenCount": 4,
+  "passesLastSeenCampaign": "claude_code_guest_pass",
+  "hasShownOpus45Notice": {
+    "707054ac-f969-42e7-8bfd-94a7f47aa31e": true
+  },
+  "s1mAccessCache": {
+    "707054ac-f969-42e7-8bfd-94a7f47aa31e": {
+      "hasAccess": false,
+      "hasAccessNotAsDefault": false,
+      "timestamp": 1770841109026
+    }
+  },
+  "groveConfigCache": {
+    "095c19c2-a510-4277-b939-b3cea689b3fa": {
+      "grove_enabled": true,
+      "timestamp": 1770841108099
+    }
+  },
+  "officialMarketplaceAutoInstallAttempted": true,
+  "officialMarketplaceAutoInstalled": true,
+  "lastPlanModeUse": 1770841445566,
+  "feedbackSurveyState": {
+    "lastShownTime": 1770734377923
+  },
+  "hasVisitedPasses": false,
+  "passesLastSeenRemaining": 3,
+  "clientDataCache": {
+    "data": {},
+    "timestamp": 1770735063017
+  },
+  "hasShownOpus46Notice": {
+    "707054ac-f969-42e7-8bfd-94a7f47aa31e": true
+  },
+  "oauthAccount": {
+    "accountUuid": "095c19c2-a510-4277-b939-b3cea689b3fa",
+    "emailAddress": "itsmxzou@gmail.com",
+    "organizationUuid": "707054ac-f969-42e7-8bfd-94a7f47aa31e",
+    "hasExtraUsageEnabled": false,
+    "billingType": "stripe_subscription",
+    "accountCreatedAt": "2026-01-12T22:40:32.956218Z",
+    "subscriptionCreatedAt": "2026-01-12T22:45:31.086142Z",
+    "displayName": "MX.ZOU"
+  },
+  "anonymousId": "claudecode.v1.60a61f25-ba58-4eb2-8c8d-5f4875f4b0ea",
+  "penguinModeOrgEnabled": false,
+  "opus46FeedSeenCount": 35,
+  "skillUsage": {
+    "openspec:proposal": {
+      "usageCount": 1,
+      "lastUsedAt": 1770720535389
+    },
+    "openspec:apply": {
+      "usageCount": 1,
+      "lastUsedAt": 1770720658015
+    },
+    "openspec:archive": {
+      "usageCount": 1,
+      "lastUsedAt": 1770720782644
+    },
+    "opsx:ff": {
+      "usageCount": 1,
+      "lastUsedAt": 1770841738583
+    }
+  },
+  "showSpinnerTree": false,
+  "bypassPermissionsModeAccepted": true
+}

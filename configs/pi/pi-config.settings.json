@@ -1,0 +1,28 @@
+{
+  "defaultProvider": "nvidia-nim",
+  "defaultModel": "moonshotai/kimi-k2.5",
+  "defaultThinkingLevel": "medium",
+  "theme": "dark",
+  "compaction": {
+    "enabled": true,
+    "reserveTokens": 16384,
+    "keepRecentTokens": 20000
+  },
+  "retry": {
+    "enabled": true,
+    "maxRetries": 3
+  },
+  "enabledModels": [
+    "google/gemma-4-31b-it",
+    "moonshotai/kimi-k2.5",
+    "claude-*",
+    "gpt-4o"
+  ],
+  "packages": [
+    "./swift-agent-skills",
+    "./agent-skills"
+  ],
+  "enableSkillCommands": true,
+  "steeringMode": "one-at-a-time",
+  "followUpMode": "one-at-a-time"
+}

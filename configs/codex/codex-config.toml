@@ -1,0 +1,12 @@
+model = "gpt-5.4"
+model_reasoning_effort = "xhigh"
+
+# Replace these absolute paths with your own working directories.
+[projects."/absolute/path/to/work-repo"]
+trust_level = "trusted"
+
+[projects."/absolute/path/to/experimental-repo"]
+trust_level = "untrusted"
+
+[notice.model_migrations]
+"gpt-5.2-codex" = "gpt-5.3-codex"
