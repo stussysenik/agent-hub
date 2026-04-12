@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "/Users/s3nik/Desktop/portfolio-system": "portfolio-system",
+    "/Users/s3nik/Desktop/portfolio-forever": "portfolio-forever",
+    "/Users/s3nik/Desktop/setup-glm-5": "setup-glm-5",
+    "/Users/s3nik/Desktop/autoresearch-playground": "autoresearch-playground",
+    "/Users/s3nik/Desktop": "desktop",
+    "/Users/s3nik/Desktop/aider-playground": "aider-playground",
+    "/Users/s3nik/Desktop/local-inference": "local-inference",
+    "/Users/s3nik/Desktop/Perplexica": "perplexica",
+    "/Users/s3nik/Desktop/private-local-inference": "private-local-inference",
+    "/Users/s3nik/Desktop/rust-portfolio-forever": "rust-portfolio-forever"
+  }
+}
