@@ -77,3 +77,25 @@ Designed for **High-Speed Mobility**: Go from a fresh machine to a fully-equippe
 ---
 
 **Last Updated:** Sun Apr 12 17:19:30 CEST 2026
+
+---
+
+## 🎨 Design & Quality Skills
+
+The hub includes specialized skills from **Emil Kowalski** and others to maintain high interaction and visual standards:
+
+### 🛠️ Development Health
+- **React Doctor:** Automatic audit for React best practices, hook usage, and performance.
+  - *Usage:* `activate_skill react-doctor`
+
+### ✨ Motion & Interaction
+- **Emil Design Eng:** Philosophical guidelines on UI polish and invisible details.
+- **Design Motion Principles:** Expert motion audits (Emil Kowalski, Jakub Krehel, Jhey Tompkins).
+  - *Usage:* `activate_skill design-motion-principles`
+
+### 📐 System Architecture
+- **OpenSpec:** Spec-driven development system for resilient full-stack rewrites.
+  - *Config:* `configs/openspec/openspec.json`
+  - *Commands:* `openspec init`, `openspec change`, `openspec instructions`
+
+---
